@@ -100,3 +100,12 @@ Utilizei a IA para acelerar a codificação e a análise exploratória. Ao lidar
 https://www.udemy.com/certificate/UC-dddc9b3d-f106-412a-8f4a-417217cb247e/
 
 https://www.udemy.com/certificate/UC-1a172684-0068-41a2-bb01-ca6265ec829e/
+
+
+### Outros comandos:
+
+Liquid Clustering: Substitui o particionamento estático e o Z-Order, reorganizando os dados de forma automática e flexível conforme as chaves de consulta mudam.
+
+OPTIMIZE: Compacta vários arquivos pequenos em arquivos maiores e otimizados para acelerar a leitura da tabela (OPTIMIZE tabela).
+
+Vacuum: Remove fisicamente arquivos antigos não referenciados pelo log do Delta para economizar armazenamento, após um período de retenção (VACUUM tabela RETAIN 168 HOURS).
